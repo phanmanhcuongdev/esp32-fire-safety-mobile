@@ -1,0 +1,45 @@
+# Gradle and Kotlin caches
+/.gradle/
+/.kotlin/
+build/
+**/build/
+
+# IDE files
+/.idea/
+*.iml
+.vscode/
+/captures/
+**/.cxx/
+**/.externalNativeBuild/
+
+# Local environment and SDK path
+/local.properties
+!/local.properties.example
+
+# Build artifacts and logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.log
+*.dump
+/private/
+
+# Keystores, signing configs, certificates, and environment secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.crt
+*.cer
+keystore.properties
+key.properties
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
