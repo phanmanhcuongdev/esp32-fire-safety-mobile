@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PCCC Mobile</string>
+    <string name="chart_empty">Không có dữ liệu trong khoảng đã chọn.</string>
+    <string name="chart_latest">Mẫu gần nhất</string>
+    <string name="chart_selected">Mẫu đã chọn</string>
+    <string name="chart_description">Biểu đồ %1$s, %2$d điểm đo</string>
+</resources>
